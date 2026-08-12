@@ -1,3 +1,4 @@
+//references from in class examples and homework 3
 const express = require('express');
 const axios = require('axios');
 const path = require('path');
@@ -7,6 +8,7 @@ app.set('view engine', 'ejs');
 app.set('views', path.join(__dirname, 'views'));
 app.use(express.static(path.join(__dirname, 'public')));
 
+// API endpoint to fetch the top 50 coins from CoinGecko from exam guidelines
 const COINGECKO_URL =
   'https://api.coingecko.com/api/v3/coins/markets?vs_currency=usd&order=market_cap_desc&per_page=50&page=1';
 
