@@ -1,4 +1,4 @@
-//references from in class examples and homework 3
+//references from in class examples and especially references homework 3
 const express = require('express');
 const axios = require('axios');
 const path = require('path');
